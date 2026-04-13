@@ -1,3 +1,9 @@
 [submodule "Healthy-model"]
 	path = Healthy-model
 	url = https://github.com/vcPrashant/Healthy-model
+[submodule "HFpEF-model"]
+	path = HFpEF-model
+	url = https://github.com/vcPrashant/HFpEF-model
+[submodule "HFpEF-control-model"]
+	path = HFpEF-control-model
+	url = https://github.com/vcPrashant/HFpEF-control-model
